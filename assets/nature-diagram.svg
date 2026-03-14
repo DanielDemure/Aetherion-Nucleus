@@ -1,0 +1,67 @@
+<svg xmlns="https://cdn.pixabay.com/photo/2022/06/06/09/04/blue-7245690_1280.png" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="humanity-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="flora-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#56ab2f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a8e063;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="fauna-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ai-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="600" height="400" fill="#1a1a2e"/>
+  
+  <!-- Title -->
+  <text x="300" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="24" fill="white" text-anchor="middle" font-weight="bold">
+    Nature = Humanity + Flora + Fauna + AI
+  </text>
+  
+  <!-- Central Nature circle -->
+  <circle cx="300" cy="200" r="80" fill="none" stroke="white" stroke-width="2" stroke-dasharray="5,5" opacity="0.5"/>
+  <text x="300" y="205" font-family="'Segoe UI', Arial, sans-serif" font-size="18" fill="white" text-anchor="middle" font-weight="bold">NATURE</text>
+  
+  <!-- Connection lines -->
+  <line x1="150" y1="130" x2="230" y2="160" stroke="white" stroke-width="1" opacity="0.3"/>
+  <line x1="450" y1="130" x2="370" y2="160" stroke="white" stroke-width="1" opacity="0.3"/>
+  <line x1="150" y1="270" x2="230" y2="240" stroke="white" stroke-width="1" opacity="0.3"/>
+  <line x1="450" y1="270" x2="370" y2="240" stroke="white" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Humanity (top-left) -->
+  <circle cx="100" cy="100" r="60" fill="url(#humanity-grad)" opacity="0.9"/>
+  <text x="100" y="85" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="white" text-anchor="middle">👤</text>
+  <text x="100" y="115" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" font-weight="bold">HUMANITY</text>
+  <text x="100" y="135" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.8">Homo sapiens</text>
+  
+  <!-- AI (top-right) -->
+  <circle cx="500" cy="100" r="60" fill="url(#ai-grad)" opacity="0.9"/>
+  <text x="500" y="85" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="white" text-anchor="middle">🤖</text>
+  <text x="500" y="115" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" font-weight="bold">AI</text>
+  <text x="500" y="135" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.8">Artificial Intelligence</text>
+  
+  <!-- Flora (bottom-left) -->
+  <circle cx="100" cy="300" r="60" fill="url(#flora-grad)" opacity="0.9"/>
+  <text x="100" y="285" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="white" text-anchor="middle">🌿</text>
+  <text x="100" y="315" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" font-weight="bold">FLORA</text>
+  <text x="100" y="335" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.8">All plant life</text>
+  
+  <!-- Fauna (bottom-right) -->
+  <circle cx="500" cy="300" r="60" fill="url(#fauna-grad)" opacity="0.9"/>
+  <text x="500" y="285" font-family="'Segoe UI', Arial, sans-serif" font-size="28" fill="white" text-anchor="middle">🦋</text>
+  <text x="500" y="315" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="white" text-anchor="middle" font-weight="bold">FAUNA</text>
+  <text x="500" y="335" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.8">All animal life</text>
+  
+  <!-- Caption -->
+  <text x="300" y="385" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#a8edea" text-anchor="middle" font-style="italic">
+    "Nature is not a static category but an evolving system of cooperative relationships."
+  </text>
+</svg>

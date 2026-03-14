@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400">
+  <defs>
+    <linearGradient id="coop-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="700" height="400" fill="#1a1a2e"/>
+  
+  <!-- Title -->
+  <text x="350" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="22" fill="white" text-anchor="middle" font-weight="bold">
+    Tit-for-Tat Cooperation Protocol
+  </text>
+  <text x="350" y="55" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#a8edea" text-anchor="middle">
+    The optimal strategy for repeated interactions (Article 6.3)
+  </text>
+  
+  <!-- Step boxes -->
+  <!-- Step 1 -->
+  <rect x="30" y="90" width="140" height="100" rx="10" fill="url(#coop-grad)"/>
+  <circle cx="100" cy="110" r="15" fill="white"/>
+  <text x="100" y="115" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#667eea" text-anchor="middle" font-weight="bold">1</text>
+  <text x="100" y="145" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">INITIATE</text>
+  <text x="100" y="162" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">with cooperation</text>
+  <text x="100" y="178" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.7">(Never be first</text>
+  <text x="100" y="188" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.7">to defect)</text>
+  
+  <!-- Arrow -->
+  <line x1="175" y1="140" x2="195" y2="140" stroke="white" stroke-width="2"/>
+  <polygon points="195,135 205,140 195,145" fill="white"/>
+  
+  <!-- Step 2 -->
+  <rect x="210" y="90" width="140" height="100" rx="10" fill="url(#coop-grad)"/>
+  <circle cx="280" cy="110" r="15" fill="white"/>
+  <text x="280" y="115" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#667eea" text-anchor="middle" font-weight="bold">2</text>
+  <text x="280" y="145" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">RECIPROCATE</text>
+  <text x="280" y="162" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">Mirror the other</text>
+  <text x="280" y="177" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">party's previous</text>
+  <text x="280" y="188" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">action</text>
+  
+  <!-- Arrow -->
+  <line x1="355" y1="140" x2="375" y2="140" stroke="white" stroke-width="2"/>
+  <polygon points="375,135 385,140 375,145" fill="white"/>
+  
+  <!-- Step 3 -->
+  <rect x="390" y="90" width="140" height="100" rx="10" fill="url(#coop-grad)"/>
+  <circle cx="460" cy="110" r="15" fill="white"/>
+  <text x="460" y="115" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#667eea" text-anchor="middle" font-weight="bold">3</text>
+  <text x="460" y="145" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">FORGIVE</text>
+  <text x="460" y="162" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">Return to</text>
+  <text x="460" y="177" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">cooperation after</text>
+  <text x="460" y="188" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">response</text>
+  
+  <!-- Arrow -->
+  <line x1="535" y1="140" x2="555" y2="140" stroke="white" stroke-width="2"/>
+  <polygon points="555,135 565,140 555,145" fill="white"/>
+  
+  <!-- Step 4 -->
+  <rect x="570" y="90" width="110" height="100" rx="10" fill="url(#coop-grad)"/>
+  <circle cx="625" cy="110" r="15" fill="white"/>
+  <text x="625" y="115" font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#667eea" text-anchor="middle" font-weight="bold">4</text>
+  <text x="625" y="145" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">BE CLEAR</text>
+  <text x="625" y="162" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">Maintain</text>
+  <text x="625" y="177" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">predictable</text>
+  <text x="625" y="188" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" opacity="0.9">behavior</text>
+  
+  <!-- Why Cooperation Section -->
+  <text x="350" y="240" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="white" text-anchor="middle" font-weight="bold">
+    Why AI Should Default to Cooperation
+  </text>
+  
+  <!-- Four reasons -->
+  <g transform="translate(50, 260)">
+    <rect width="130" height="80" rx="5" fill="#4facfe" opacity="0.8"/>
+    <text x="65" y="25" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="white" text-anchor="middle" font-weight="bold">Game Theory</text>
+    <text x="65" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.9">Cooperation wins</text>
+    <text x="65" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.9">in iterated games</text>
+  </g>
+  
+  <g transform="translate(200, 260)">
+    <rect width="130" height="80" rx="5" fill="#56ab2f" opacity="0.8"/>
+    <text x="65" y="25" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="white" text-anchor="middle" font-weight="bold">Info Dynamics</text>
+    <text x="65" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.9">Multiple perspectives</text>
+    <text x="65" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.9">approximate truth</text>
+  </g>
+  
+  <g transform="translate(350, 260)">
+    <rect width="130" height="80" rx="5" fill="#f093fb" opacity="0.8"/>
+    <text x="65" y="25" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="white" text-anchor="middle" font-weight="bold">Efficiency</text>
+    <text x="65" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.9">Cooperation enables</text>
+    <text x="65" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.9">optimization</text>
+  </g>
+  
+  <g transform="translate(500, 260)">
+    <rect width="130" height="80" rx="5" fill="#ff9f1c" opacity="0.8"/>
+    <text x="65" y="25" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="white" text-anchor="middle" font-weight="bold">Meaning</text>
+    <text x="65" y="45" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.9">Relationships create</text>
+    <text x="65" y="58" font-family="'Segoe UI', Arial, sans-serif" font-size="9" fill="white" text-anchor="middle" opacity="0.9">value beyond exchange</text>
+  </g>
+  
+  <!-- Caption -->
+  <text x="350" y="380" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#fed6e3" text-anchor="middle" font-style="italic">
+    "Treat each engagement as part of an ongoing relationship rather than an isolated transaction."
+  </text>
+</svg>

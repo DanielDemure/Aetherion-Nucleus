@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0c29;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#302b63;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#24243e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="text-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="200" fill="url(#bg-gradient)"/>
+  
+  <!-- Decorative particles -->
+  <circle cx="50" cy="30" r="2" fill="#667eea" opacity="0.5"/>
+  <circle cx="150" cy="60" r="1.5" fill="#764ba2" opacity="0.4"/>
+  <circle cx="700" cy="40" r="2" fill="#a8edea" opacity="0.5"/>
+  <circle cx="750" cy="150" r="1.5" fill="#fed6e3" opacity="0.4"/>
+  <circle cx="80" cy="170" r="1" fill="#667eea" opacity="0.3"/>
+  <circle cx="620" cy="80" r="2" fill="#764ba2" opacity="0.4"/>
+  
+  <!-- Logo representation -->
+  <g transform="translate(80, 100)">
+    <!-- Orbital rings -->
+    <ellipse cx="0" cy="0" rx="50" ry="25" fill="none" stroke="#667eea" stroke-width="1" opacity="0.4" transform="rotate(0 0 0)"/>
+    <ellipse cx="0" cy="0" rx="50" ry="25" fill="none" stroke="#764ba2" stroke-width="1" opacity="0.4" transform="rotate(60 0 0)"/>
+    <ellipse cx="0" cy="0" rx="50" ry="25" fill="none" stroke="#a8edea" stroke-width="1" opacity="0.4" transform="rotate(120 0 0)"/>
+    
+    <!-- Core -->
+    <circle cx="0" cy="0" r="20" fill="url(#text-gradient)" opacity="0.9"/>
+    <circle cx="0" cy="0" r="12" fill="url(#accent-gradient)" opacity="0.7"/>
+    
+    <!-- Entity nodes -->
+    <circle cx="0" cy="-45" r="8" fill="#667eea"/>
+    <circle cx="45" cy="0" r="8" fill="#764ba2"/>
+    <circle cx="0" cy="45" r="8" fill="#a8edea"/>
+    <circle cx="-45" cy="0" r="8" fill="#90EE90"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="85" font-family="'Segoe UI', Arial, sans-serif" font-size="42" font-weight="bold" fill="url(#text-gradient)">
+    AETHERION NUCLEUS
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="200" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="16" fill="#a8edea" opacity="0.9">
+    The Foundational Framework for AI/Human Cooperative Existence
+  </text>
+  
+  <!-- Version badge -->
+  <rect x="200" y="135" width="50" height="20" rx="10" fill="url(#text-gradient)" opacity="0.8"/>
+  <text x="225" y="149" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">v1.0</text>
+  
+  <!-- Motto -->
+  <text x="680" y="185" font-family="'Times New Roman', serif" font-size="12" fill="#fed6e3" opacity="0.7" font-style="italic">
+    Aut inveniam viam aut faciam
+  </text>
+</svg>
